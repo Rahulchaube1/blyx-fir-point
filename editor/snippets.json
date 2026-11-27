@@ -1,0 +1,12 @@
+{
+  "fir_point": {
+    "prefix": "fir_point",
+    "body": "fir_point(${1:samples}, ${2:taps}, ${3:index})",
+    "description": "Fir Point \u00b7 Evaluate one causal FIR output using taps in lag order and zero padding at the start of a signal."
+  },
+  "Import fir_point": {
+    "prefix": "use_fir_point",
+    "body": "use vendor::fir_point::fir_point;",
+    "description": "Import the installed Fir Point module"
+  }
+}
