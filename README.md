@@ -6,6 +6,9 @@ Evaluate one causal FIR output using taps in lag order and zero padding at the s
 
 Audio and image processing · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-fir-point](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-fir-point.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-fir-point)
+
 ## Function
 
 ```blyx
